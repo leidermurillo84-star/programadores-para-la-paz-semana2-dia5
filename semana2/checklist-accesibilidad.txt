@@ -1,35 +1,35 @@
-Checklist de accesibilidad – Formulario Participa
+Checklist de accesibilidad – Participacion activa en programacion.
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Leyder Alexander Cuesta Murillo
+Fecha:30/04/2026
+Nombre de la rama:Leyder Cuesta
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:Si es claro.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta:Si lo explica.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
 Respuesta:
-
+Si todo esta visible.
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:Si es lenguaje es entendible al leer.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta:Si solo pide lo correpondiente. 
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Si lo permite.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: No lo incluye.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:No lo persivo.
 
 9. ¿La página se puede leer con facilidad?
 Respuesta:
-
+Si se puede leer con facilidad.
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Incluir lo que se pregunta en el numeral 2 y 7 solo eso.
